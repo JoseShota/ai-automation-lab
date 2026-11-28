@@ -6,7 +6,7 @@ Una entrada por sesión. Formato: qué hice, qué aprendí, qué sigue, horas.
 
 ## 2026-10-12 (lunes) · Arranque
 
-**Objetivo general:** llegar preparado a la propuesta del proyecto con la Secretaría de Administración y Finanzas de la CDMX (colaboración con el BID), con 4 workflows funcionando y documentados en 6 semanas (13 de octubre al 22 de noviembre).
+**Objetivo general:** tener 4 workflows de automatización para finanzas públicas funcionando y documentados en 6 semanas (13 de octubre al 22 de noviembre).
 
 **Qué hice**
 - Armé el plan de preparación de 6 semanas.
